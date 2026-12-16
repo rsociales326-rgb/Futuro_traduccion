@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>El futuro de la traducción ya empezó | Laboratorio de tendencias</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #5d6b79; /* Gris acero mate que protege la vista y reduce el brillo */
+      color: #0f172a;
+    }
+
+    /* Estilos de impresión / exportación limpia a PDF */
+    @media print {
+      body {
+        background-color: #ffffff !important;
+        color: #0f172a !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .station-panel {
+        display: block !important;
+        box-shadow: none !important;
+        border: 1px solid #cbd5e1 !important;
+        margin-bottom: 1.5rem !important;
+        break-inside: avoid;
+      }
+      textarea, input, select {
+        border: 1px solid #94a3b8 !important;
+        background-color: #ffffff !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-slate-300 selection:text-slate-900">
+
+  <!-- Barra superior institucional -->
+  <header class="sticky top-0 z-50 bg-[#1e293b]/95 text-slate-100 backdrop-blur border-b border-slate-700 shadow-md">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-2">
+      <div class="font-bold text-sm sm:text-base tracking-tight">
+        Profa. Verónica Hermida <span class="text-sky-300 font-semibold">| @verotraduceok</span>
+      </div>
+      <span class="bg-sky-500/20 text-sky-200 border border-sky-400/40 px-3 py-1 rounded-full text-xs font-semibold">
+        Herramientas tecnológicas · Sesión final
+      </span>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 py-6 pb-16">
+
+    <!-- Portada limpia -->
+    <section class="bg-slate-800 border border-slate-700 rounded-2xl p-6 sm:p-7 shadow-lg mb-6 text-white">
+      <div class="inline-flex items-center gap-2 bg-sky-500/20 text-sky-200 border border-sky-400/30 text-xs font-bold px-2.5 py-1 rounded-full mb-3">
+        <span>🔬 Laboratorio de tendencias</span>
+        <span>·</span>
+        <span>Cierre de curso</span>
+      </div>
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight mb-2">
+        El futuro de la traducción ya empezó
+      </h1>
+      <p class="text-slate-300 text-sm sm:text-base max-w-3xl mb-4 leading-relaxed">
+        Pon a prueba tu criterio profesional frente a datos reales de la industria, casos críticos y decisiones estratégicas rumbo a 2030.
+      </p>
+      <div class="flex flex-wrap gap-2 text-xs sm:text-sm font-semibold text-slate-200">
+        <span class="bg-slate-700/60 border border-slate-600 px-3 py-1 rounded-xl">⏱️ 90 minutos</span>
+        <span class="bg-slate-700/60 border border-slate-600 px-3 py-1 rounded-xl">🧭 6 estaciones</span>
+      </div>
+    </section>
+
+    <!-- Instrucciones de interfaz simplificadas y claras -->
+    <section class="bg-white border border-slate-300 rounded-2xl p-5 sm:p-6 shadow-md mb-6">
+      <div class="flex items-center gap-2 mb-3">
+        <span class="text-xl">🧭</span>
+        <h2 class="text-base sm:text-lg font-bold text-slate-900">
+          Guía rápida de participación
+        </h2>
+      </div>
+
+      <!-- Cuadrícula simplificada de 4 pasos directos -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-5">
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 flex gap-2.5">
+          <span class="flex items-center justify-center w-6 h-6 rounded-full bg-sky-600 text-white font-bold text-xs shrink-0">1</span>
+          <div>
+            <strong class="block text-slate-900 text-xs sm:text-sm font-bold">Identifícate</strong>
+            <p class="text-slate-600 text-[11px] sm:text-xs">Escribe tu nombre abajo.</p>
+          </div>
+        </div>
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 flex gap-2.5">
+          <span class="flex items-center justify-center w-6 h-6 rounded-full bg-sky-600 text-white font-bold text-xs shrink-0">2</span>
+          <div>
+            <strong class="block text-slate-900 text-xs sm:text-sm font-bold">Vota el radar</strong>
+            <p class="text-slate-600 text-[11px] sm:text-xs">Opina sobre las 5 afirmaciones.</p>
+          </div>
+        </div>
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 flex gap-2.5">
+          <span class="flex items-center justify-center w-6 h-6 rounded-full bg-sky-600 text-white font-bold text-xs shrink-0">3</span>
+          <div>
+            <strong class="block text-slate-900 text-xs sm:text-sm font-bold">Resuelve tu caso</strong>
+            <p class="text-slate-600 text-[11px] sm:text-xs">Analiza y prepara tu defensa.</p>
+          </div>
+        </div>
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 flex gap-2.5">
+          <span class="flex items-center justify-center w-6 h-6 rounded-full bg-sky-600 text-white font-bold text-xs shrink-0">4</span>
+          <div>
+            <strong class="block text-slate-900 text-xs sm:text-sm font-bold">Guarda tu PDF</strong>
+            <p class="text-slate-600 text-[11px] sm:text-xs">Finaliza y descarga tu bitácora.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-4 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center gap-3">
+        <label for="studentName" class="text-xs font-bold uppercase tracking-wider text-slate-700 shrink-0">
+          Nombre del alumno(a):
+        </label>
+        <input
+          type="text"
+          id="studentName"
+          placeholder="Escribe tu nombre completo para comenzar..."
+          class="w-full sm:max-w-md px-3.5 py-2 rounded-xl border border-slate-300 bg-white text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-sky-500 focus:border-sky-500"
+        />
+      </div>
+    </section>
+
+    <!-- Navegación entre las 6 estaciones -->
+    <nav class="flex gap-1.5 overflow-x-auto pb-2 mb-5 no-print" aria-label="Estaciones de la sesión">
+      <button onclick="showStation(1)" id="nav-1" class="nav-btn bg-slate-800 text-white border border-slate-800 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition flex items-center gap-1.5 cursor-pointer">
+        1. Radar inicial <span class="bg-white/20 px-1.5 py-0.5 rounded text-[10px]">10 min</span>
+      </button>
+      <button onclick="showStation(2)" id="nav-2" class="nav-btn bg-white text-slate-700 hover:bg-slate-100 border border-slate-300 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition flex items-center gap-1.5 cursor-pointer">
+        2. Tendencias 2026 <span class="bg-slate-100 text-slate-600 px-1.5 py-0.5 rounded text-[10px]">15 min</span>
+      </button>
+      <button onclick="showStation(3)" id="nav-3" class="nav-btn bg-white text-slate-700 hover:bg-slate-100 border border-slate-300 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition flex items-center gap-1.5 cursor-pointer">
+        3. Desafío individual <span class="bg-slate-100 text-slate-600 px-1.5 py-0.5 rounded text-[10px]">20 min</span>
+      </button>
+      <button onclick="showStation(4)" id="nav-4" class="nav-btn bg-white text-slate-700 hover:bg-slate-100 border border-slate-300 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition flex items-center gap-1.5 cursor-pointer">
+        4. Subasta 2030 <span class="bg-slate-100 text-slate-600 px-1.5 py-0.5 rounded text-[10px]">15 min</span>
+      </button>
+      <button onclick="showStation(5)" id="nav-5" class="nav-btn bg-white text-slate-700 hover:bg-slate-100 border border-slate-300 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition flex items-center gap-1.5 cursor-pointer">
+        5. Vacante del futuro <span class="bg-slate-100 text-slate-600 px-1.5 py-0.5 rounded text-[10px]">20 min</span>
+      </button>
+      <button onclick="showStation(6)" id="nav-6" class="nav-btn bg-white text-slate-700 hover:bg-slate-100 border border-slate-300 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition flex items-center gap-1.5 cursor-pointer">
+        6. Cierre y PDF <span class="bg-slate-100 text-slate-600 px-1.5 py-0.5 rounded text-[10px]">10 min</span>
+      </button>
+    </nav>
+
+    <!-- ESTACIÓN 1: ROMPEHIELO -->
+    <section id="station-1" class="station-panel bg-white border border-slate-300 rounded-2xl p-5 sm:p-7 shadow-md">
+      <div class="flex flex-wrap justify-between items-start gap-3 pb-3 mb-4 border-b border-slate-200">
+        <div>
+          <h2 class="text-lg sm:text-xl font-bold text-slate-900">1. ¿Qué tan actualizado está nuestro radar?</h2>
+          <p class="text-xs sm:text-sm text-slate-600">Registra tu postura sobre estas 5 afirmaciones iniciales.</p>
+        </div>
+        <span class="bg-amber-100 text-amber-900 border border-amber-300 px-2.5 py-1 rounded-full text-xs font-bold">10 min</span>
+      </div>
+
+      <div class="bg-slate-50 border border-slate-200 text-slate-800 rounded-xl p-3.5 text-xs sm:text-sm mb-4">
+        <strong>Tu tarea:</strong> Selecciona una postura para cada afirmación y anota un breve argumento.
+      </div>
+
+      <div id="statementsContainer" class="space-y-3"></div>
+
+      <div class="flex flex-wrap justify-between items-center gap-3 mt-5 pt-4 border-t border-slate-200 no-print">
+        <span class="text-xs font-semibold text-slate-500" id="voteProgress">0 de 5 afirmaciones respondidas</span>
+        <button onclick="showStation(2)" class="bg-slate-800 hover:bg-slate-900 text-white px-4 py-2 rounded-xl text-sm font-bold transition cursor-pointer">
+          Continuar a Tendencias 2026 →
+        </button>
+      </div>
+    </section>
+
+    <!-- ESTACIÓN 2: RADAR DE TENDENCIAS (SIMPLIFICADA Y CON MÁS DATOS CLAROS) -->
+    <section id="station-2" class="station-panel hidden bg-white border border-slate-300 rounded-2xl p-5 sm:p-7 shadow-md">
+      <div class="flex flex-wrap justify-between items-start gap-3 pb-3 mb-4 border-b border-slate-200">
+        <div>
+          <h2 class="text-lg sm:text-xl font-bold text-slate-900">2. ¿Cómo está cambiando el trabajo del traductor?</h2>
+          <p class="text-xs sm:text-sm text-slate-600">Cinco cambios reales en la industria y los datos que los respaldan.</p>
+        </div>
+        <span class="bg-sky-100 text-sky-900 border border-sky-300 px-2.5 py-1 rounded-full text-xs font-bold">15 min</span>
+      </div>
+
+      <div class="bg-slate-50 border border-slate-200 text-slate-800 rounded-xl p-3.5 text-xs sm:text-sm mb-5">
+        <strong>Tu tarea:</strong> Lee los 5 cambios principales en nuestra profesión, revisa los datos de la industria y anota tu reflexión abajo.
+      </div>
+
+      <!-- 5 Tarjetas en lenguaje sencillo y directo -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-6">
+        <article class="bg-slate-50 border border-slate-200 rounded-xl overflow-hidden flex flex-col">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=700&q=80" onerror="this.src='https://placehold.co/700x320/dbeafe/1e40af?text=Gestion+de+IA'" alt="Gestión de IA" class="w-full h-32 object-cover" />
+          <div class="p-3.5 flex-1">
+            <span class="inline-block bg-sky-100 text-sky-900 text-[10px] font-bold px-2 py-0.5 rounded-full mb-1.5">Cambio 01</span>
+            <h3 class="font-bold text-slate-900 text-sm mb-1">De traducir desde cero a guiar la IA</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">En lugar de teclear cada palabra, el traductor configura glosarios, prepara instrucciones (prompts) y supervisa el proceso automático.</p>
+          </div>
+        </article>
+
+        <article class="bg-slate-50 border border-slate-200 rounded-xl overflow-hidden flex flex-col">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=80" onerror="this.src='https://placehold.co/700x320/d1fae5/065f46?text=Control+de+Calidad'" alt="Calidad" class="w-full h-32 object-cover" />
+          <div class="p-3.5 flex-1">
+            <span class="inline-block bg-emerald-100 text-emerald-900 text-[10px] font-bold px-2 py-0.5 rounded-full mb-1.5">Cambio 02</span>
+            <h3 class="font-bold text-slate-900 text-sm mb-1">Revisar y corregir con criterio experto</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">Crece la demanda de posedición: detectar errores ocultos de la máquina, inventos (alucinaciones) y fallos de sentido.</p>
+          </div>
+        </article>
+
+        <article class="bg-slate-50 border border-slate-200 rounded-xl overflow-hidden flex flex-col">
+          <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=700&q=80" onerror="this.src='https://placehold.co/700x320/ede9fe/5b21b6?text=Video+y+Audio'" alt="Multimodal" class="w-full h-32 object-cover" />
+          <div class="p-3.5 flex-1">
+            <span class="inline-block bg-violet-100 text-violet-900 text-[10px] font-bold px-2 py-0.5 rounded-full mb-1.5">Cambio 03</span>
+            <h3 class="font-bold text-slate-900 text-sm mb-1">Más allá del texto: video, voz e imagen</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">Mucho trabajo actual consiste en adaptar videos, subtítulos, doblaje y contenido accesible para redes y plataformas.</p>
+          </div>
+        </article>
+
+        <article class="bg-slate-50 border border-slate-200 rounded-xl overflow-hidden flex flex-col">
+          <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=700&q=80" onerror="this.src='https://placehold.co/700x320/ffedd5/9a3412?text=Temas+Delicados'" alt="Especialización" class="w-full h-32 object-cover" />
+          <div class="p-3.5 flex-1">
+            <span class="inline-block bg-orange-100 text-orange-900 text-[10px] font-bold px-2 py-0.5 rounded-full mb-1.5">Cambio 04</span>
+            <h3 class="font-bold text-slate-900 text-sm mb-1">Especialización en temas delicados</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">En medicina, leyes o finanzas un error cuesta dinero o vidas; ahí el humano sigue siendo indispensable y responsable.</p>
+          </div>
+        </article>
+
+        <article class="bg-slate-50 border border-slate-200 rounded-xl overflow-hidden flex flex-col">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=700&q=80" onerror="this.src='https://placehold.co/700x320/ffe4e6/9f1239?text=Nuevos+Puestos'" alt="Perfiles" class="w-full h-32 object-cover" />
+          <div class="p-3.5 flex-1">
+            <span class="inline-block bg-rose-100 text-rose-900 text-[10px] font-bold px-2 py-0.5 rounded-full mb-1.5">Cambio 05</span>
+            <h3 class="font-bold text-slate-900 text-sm mb-1">Nuevos puestos y formas de cobrar</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">Se buscan perfiles para crear glosarios de empresa, asesorar clientes y cobrar por hora o proyecto, no solo por palabra.</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Datos reales ampliados y explicados de forma clara -->
+      <div class="bg-sky-50/70 border border-sky-200 rounded-2xl p-4 sm:p-5">
+        <div class="mb-3">
+          <h3 class="font-bold text-slate-900 text-sm sm:text-base">📊 Lo que dicen los estudios recientes de la industria</h3>
+          <p class="text-xs text-slate-600">Cifras clave para contrastar lo que votaste en la Estación 1:</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 mb-4">
+          <div class="bg-white border border-slate-200 rounded-xl p-3.5 shadow-xs">
+            <div class="text-xl font-extrabold text-sky-700 mb-1">64% de profesionales</div>
+            <p class="text-xs text-slate-700 leading-relaxed">Ya utiliza traducción automática o inteligencia artificial en su trabajo diario como punto de partida.</p>
+            <span class="block text-[10px] text-slate-400 mt-1.5">Encuesta Europea de la Industria Lingüística (ELIS)</span>
+          </div>
+
+          <div class="bg-white border border-slate-200 rounded-xl p-3.5 shadow-xs">
+            <div class="text-xl font-extrabold text-sky-700 mb-1">54% menos errores</div>
+            <p class="text-xs text-slate-700 leading-relaxed">Cuando un traductor revisa textos de IA con criterios claros de calidad, los fallos graves caen a la mitad.</p>
+            <span class="block text-[10px] text-slate-400 mt-1.5">Informe sobre IA y Traducción (Intento)</span>
+          </div>
+
+          <div class="bg-white border border-slate-200 rounded-xl p-3.5 shadow-xs">
+            <div class="text-xl font-extrabold text-sky-700 mb-1">70% del tiempo</div>
+            <p class="text-xs text-slate-700 leading-relaxed">En proyectos con IA, la mayor parte de la jornada se dedica a revisar, investigar términos y adaptar estilo.</p>
+            <span class="block text-[10px] text-slate-400 mt-1.5">Tendencias de productividad lingüística</span>
+          </div>
+
+          <div class="bg-white border border-slate-200 rounded-xl p-3.5 shadow-xs">
+            <div class="text-xl font-extrabold text-emerald-700 mb-1">+20% en video y audio</div>
+            <p class="text-xs text-slate-700 leading-relaxed">Es el área que más crece: subtitulado, doblaje y adaptación de contenido multimedia para empresas globales.</p>
+            <span class="block text-[10px] text-slate-400 mt-1.5">Observatorio de Localización Multimedia</span>
+          </div>
+
+          <div class="bg-white border border-slate-200 rounded-xl p-3.5 shadow-xs">
+            <div class="text-xl font-extrabold text-emerald-700 mb-1">Cobro por hora / proyecto</div>
+            <p class="text-xs text-slate-700 leading-relaxed">Más de la mitad de las agencias ya negocian tarifas por hora de revisión o consultoría en lugar de tarifa por palabra.</p>
+            <span class="block text-[10px] text-slate-400 mt-1.5">Estudio de tarifas y modelos de negocio</span>
+          </div>
+
+          <div class="bg-white border border-slate-200 rounded-xl p-3.5 shadow-xs">
+            <div class="text-xl font-extrabold text-emerald-700 mb-1">Requisito universitario</div>
+            <p class="text-xs text-slate-700 leading-relaxed">Las universidades europeas ya exigen que todo egresado sepa evaluar críticamente sistemas de IA antes de titularse.</p>
+            <span class="block text-[10px] text-slate-400 mt-1.5">Red Europea de Másteres en Traducción (EMT)</span>
+          </div>
+        </div>
+
+        <div class="pt-3 border-t border-sky-200/80">
+          <label for="radarReflection" class="block text-xs font-bold text-slate-800 mb-1">
+            ¿Qué dato te llama más la atención y cómo cambia lo que pensabas en la Estación 1?
+          </label>
+          <textarea id="radarReflection" rows="2" placeholder="Escribe aquí tu reflexión..." class="w-full p-2.5 rounded-xl border border-slate-300 bg-white text-xs text-slate-900 focus:outline-none focus:ring-2 focus:ring-sky-500"></textarea>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap justify-between items-center gap-3 mt-5 pt-4 border-t border-slate-200 no-print">
+        <button onclick="showStation(1)" class="bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-300 px-4 py-2 rounded-xl text-sm font-bold transition cursor-pointer">
+          ← Volver
+        </button>
+        <button onclick="showStation(3)" class="bg-slate-800 hover:bg-slate-900 text-white px-4 py-2 rounded-xl text-sm font-bold transition cursor-pointer">
+          Ir al Desafío →
+        </button>
+      </div>
+    </section>
+
+    <!-- ESTACIÓN 3: DESAFÍO INDIVIDUAL (SIN SUGERENCIAS QUE CONTESTEN LAS PREGUNTAS) -->
+    <section id="station-3" class="station-panel hidden bg-white border border-slate-300 rounded-2xl p-5 sm:p-7 shadow-md">
+      <div class="flex flex-wrap justify-between items-start gap-3 pb-3 mb-4 border-b border-slate-200">
+        <div>
+          <h2 class="text-lg sm:text-xl font-bold text-slate-900">3. Desafío: ¿Quién hace mejor este trabajo?</h2>
+          <p class="text-xs sm:text-sm text-slate-600">Elige tu encargo asignado, analízalo con criterio y prepara tu defensa de 1 minuto.</p>
+        </div>
+        <span class="bg-teal-100 text-teal-900 border border-teal-300 px-2.5 py-1 rounded-full text-xs font-bold">20 min</span>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2 mb-4" id="caseSelector"></div>
+
+      <div class="bg-slate-50 border border-slate-200 rounded-xl p-4">
+        <div class="bg-white border border-slate-200 rounded-xl overflow-hidden grid grid-cols-1 md:grid-cols-3 mb-4">
+          <img id="caseImage" src="" alt="Contexto" class="w-full h-32 md:h-full object-cover" />
+          <div class="p-4 md:col-span-2 flex flex-col justify-center">
+            <span class="inline-block w-fit bg-sky-100 text-sky-900 text-[10px] font-bold px-2.5 py-0.5 rounded-full mb-1" id="caseTag">Encargo #1</span>
+            <h3 id="caseTitle" class="text-base font-bold text-slate-900 mb-1"></h3>
+            <p id="caseChallenge" class="text-xs text-slate-600"></p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+          <div>
+            <label for="q1_ai" class="block text-xs font-bold text-slate-800 mb-1">1. ¿Qué partes del trabajo podría hacer la IA?</label>
+            <textarea id="q1_ai" rows="2" placeholder="Escribe tu respuesta..." class="w-full p-2.5 rounded-xl border border-slate-300 bg-white text-xs text-slate-900 focus:outline-none focus:ring-2 focus:ring-sky-500"></textarea>
+          </div>
+          <div>
+            <label for="q2_human" class="block text-xs font-bold text-slate-800 mb-1">2. ¿Qué partes requieren intervención humana obligatoria?</label>
+            <textarea id="q2_human" rows="2" placeholder="Escribe tu respuesta..." class="w-full p-2.5 rounded-xl border border-slate-300 bg-white text-xs text-slate-900 focus:outline-none focus:ring-2 focus:ring-sky-500"></textarea>
+          </div>
+          <div>
+            <label for="q3_risks" class="block text-xs font-bold text-slate-800 mb-1">3. ¿Qué riesgos o errores graves pueden surgir?</label>
+            <textarea id="q3_risks" rows="2" placeholder="Escribe tu respuesta..." class="w-full p-2.5 rounded-xl border border-slate-300 bg-white text-xs text-slate-900 focus:outline-none focus:ring-2 focus:ring-sky-500"></textarea>
+          </div>
+          <div>
+            <label for="q4_tools" class="block text-xs font-bold text-slate-800 mb-1">4. ¿Qué herramientas tecnológicas usarías para resolverlo?</label>
+            <textarea id="q4_tools" rows="2" placeholder="Escribe tu respuesta..." class="w-full p-2.5 rounded-xl border border-slate-300 bg-white text-xs text-slate-900 focus:outline-none focus:ring-2 focus:ring-sky-500"></textarea>
+          </div>
+          <div class="md:col-span-2">
+            <label for="q5_value" class="block text-xs font-bold text-slate-800 mb-1">5. Valor profesional: ¿Por qué el cliente debe contratar a un traductor humano para este encargo?</label>
+            <textarea id="q5_value" rows="2" placeholder="Redacta aquí tu argumento principal..." class="w-full p-2.5 rounded-xl border border-slate-300 bg-white text-xs text-slate-900 focus:outline-none focus:ring-2 focus:ring-sky-500"></textarea>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3 bg-white border border-slate-200 px-3 py-2 rounded-xl mt-3 no-print">
+          <span class="text-xs font-bold text-slate-700">⏱️ Cronómetro defensa (1 min):</span>
+          <span class="font-mono text-lg font-bold text-slate-900" id="timer60">01:00</span>
+          <button onclick="startTimer('timer60', 60)" class="bg-sky-100 hover:bg-sky-200 text-sky-950 px-3 py-1 rounded-lg text-xs font-bold transition cursor-pointer">Iniciar</button>
+          <button onclick="resetTimer('timer60', 60)" class="bg-slate-100 hover:bg-slate-200 text-slate-800 px-3 py-1 rounded-lg text-xs font-bold transition cursor-pointer">Reiniciar</button>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap justify-between items-center gap-3 mt-5 pt-4 border-t border-slate-200 no-print">
+        <button onclick="showStation(2)" class="bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-300 px-4 py-2 rounded-xl text-sm font-bold transition cursor-pointer">
+          ← Volver
+        </button>
+        <button onclick="showStation(4)" class="bg-slate-800 hover:bg-slate-900 text-white px-4 py-2 rounded-xl text-sm font-bold transition cursor-pointer">
+          Ir a Subasta →
+        </button>
+      </div>
+    </section>
+
+    <!-- ESTACIÓN 4: SUBASTA DE HABILIDADES -->
+    <section id="station-4" class="station-panel hidden bg-white border border-slate-300 rounded-2xl p-5 sm:p-7 shadow-md">
+      <div class="flex flex-wrap justify-between items-start gap-3 pb-3 mb-4 border-b border-slate-200">
+        <div>
+          <h2 class="text-lg sm:text-xl font-bold text-slate-900">4. Subasta de habilidades: ¿qué vale más en 2030?</h2>
+          <p class="text-xs sm:text-sm text-slate-600">Invierte tus 100 puntos en un máximo de 5 competencias.</p>
+        </div>
+        <span class="bg-rose-100 text-rose-900 border border-rose-300 px-2.5 py-1 rounded-full text-xs font-bold">15 min</span>
+      </div>
+
+      <div id="auctionAlert" class="hidden bg-amber-50 border border-amber-300 text-amber-900 px-3 py-2 rounded-xl text-xs font-bold mb-3"></div>
+
+      <div class="sticky top-14 z-20 bg-slate-50 border border-slate-200 rounded-xl p-3.5 mb-4">
+        <div class="flex flex-wrap justify-between items-center gap-2 text-xs font-bold mb-2">
+          <span id="pointsUsedText" class="text-slate-800">Puntos: 0 / 100</span>
+          <span id="skillsCountText" class="text-slate-800">Habilidades: 0 / 5</span>
+          <span id="budgetStatus" class="text-sky-800">Disponible: 100 pts</span>
+        </div>
+        <div class="h-2.5 bg-slate-200 rounded-full overflow-hidden">
+          <div id="budgetProgress" class="h-full bg-sky-600 w-0 transition-all duration-200"></div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-2 mb-4" id="skillsGrid"></div>
+
+      <div>
+        <label for="auctionArgument" class="block text-xs font-bold text-slate-800 mb-1">
+          Argumento de inversión (¿Por qué elegiste esas competencias?)
+        </label>
+        <textarea id="auctionArgument" rows="2" placeholder="Explica tu elección..." class="w-full p-2.5 rounded-xl border border-slate-300 bg-white text-xs text-slate-900 focus:outline-none"></textarea>
+      </div>
+
+      <div class="flex flex-wrap justify-between items-center gap-3 mt-5 pt-4 border-t border-slate-200 no-print">
+        <button onclick="showStation(3)" class="bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-300 px-4 py-2 rounded-xl text-sm font-bold transition cursor-pointer">
+          ← Volver
+        </button>
+        <button onclick="showStation(5)" class="bg-slate-800 hover:bg-slate-900 text-white px-4 py-2 rounded-xl text-sm font-bold transition cursor-pointer">
+          Ir a Vacante →
+        </button>
+      </div>
+    </section>
+
+    <!-- ESTACIÓN 5: VACANTE DEL FUTURO (SIN TIMER Y CON LENGUAJE ACCESIBLE) -->
+    <section id="station-5" class="station-panel hidden bg-white border border-slate-300 rounded-2xl p-5 sm:p-7 shadow-md">
+      <div class="flex flex-wrap justify-between items-start gap-3 pb-3 mb-4 border-b border-slate-200">
+        <div>
+          <h2 class="text-lg sm:text-xl font-bold text-slate-900">5. El reto final: una oferta de trabajo del futuro</h2>
+          <p class="text-xs sm:text-sm text-slate-600">Analiza este puesto real que empieza a pedirse en las empresas y prepara tu presentación.</p>
+        </div>
+        <span class="bg-indigo-100 text-indigo-900 border border-indigo-300 px-2.5 py-1 rounded-full text-xs font-bold">20 min</span>
+      </div>
+
+      <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 sm:p-5 mb-4">
+        <div class="flex flex-wrap items-center gap-2 mb-1.5">
+          <span class="bg-sky-100 text-sky-900 text-[10px] font-bold px-2 py-0.5 rounded-md">VACANTE EJEMPLO · 2030</span>
+          <span class="bg-slate-200 text-slate-700 text-[10px] font-semibold px-2 py-0.5 rounded-md">Trabajo remoto · Internacional</span>
+        </div>
+        <h3 class="text-base sm:text-lg font-extrabold text-slate-900 mb-1">
+          Especialista en Calidad Lingüística y Adaptación Cultural (con apoyo de IA)
+        </h3>
+        <p class="text-xs text-slate-700 leading-relaxed mb-3">
+          <strong>¿En qué consiste el puesto?</strong> Buscamos a una persona graduada en traducción para asegurarse de que los textos, videos y plataformas de nuestra empresa suenen naturales, respeten nuestra terminología oficial y no tengan errores graves antes de publicarse.
+        </p>
+        <div class="bg-white border border-slate-200 rounded-lg p-3">
+          <span class="block text-[11px] font-bold text-slate-800 mb-1">Tareas principales del puesto:</span>
+          <ul class="text-xs text-slate-600 list-disc list-inside space-y-1">
+            <li>Revisar y corregir traducciones generadas por inteligencia artificial para que tengan calidad profesional.</li>
+            <li>Crear y mantener glosarios con los términos oficiales de la marca.</li>
+            <li>Adaptar mensajes, campañas y subtítulos a la cultura del público hispanohablante.</li>
+            <li>Detectar fallos frecuentes de las herramientas automáticas y reportarlos al equipo.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+        <div>
+          <label for="jobStrengths" class="block text-xs font-bold text-slate-800 mb-1">1. ¿Qué sabes hacer hoy que te serviría para este puesto?</label>
+          <textarea id="jobStrengths" rows="3" placeholder="Piensa en lo que aprendiste en la carrera y en esta materia..." class="w-full p-2.5 rounded-xl border border-slate-300 bg-white text-xs text-slate-900 focus:outline-none focus:ring-2 focus:ring-sky-500"></textarea>
+        </div>
+        <div>
+          <label for="jobGaps" class="block text-xs font-bold text-slate-800 mb-1">2. ¿Qué cosas nuevas tendrías que aprender o practicar más?</label>
+          <textarea id="jobGaps" rows="3" placeholder="Anota las habilidades que te gustaría reforzar..." class="w-full p-2.5 rounded-xl border border-slate-300 bg-white text-xs text-slate-900 focus:outline-none focus:ring-2 focus:ring-sky-500"></textarea>
+        </div>
+        <div class="md:col-span-2">
+          <label for="pitch90" class="block text-xs font-bold text-slate-800 mb-1">3. Tu carta de presentación breve: ¿Cómo convencerías a la empresa de contratarte?</label>
+          <textarea id="pitch90" rows="3" placeholder="Escribe las ideas principales de lo que dirías en una entrevista..." class="w-full p-2.5 rounded-xl border border-slate-300 bg-white text-xs text-slate-900 focus:outline-none focus:ring-2 focus:ring-sky-500"></textarea>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap justify-between items-center gap-3 mt-5 pt-4 border-t border-slate-200 no-print">
+        <button onclick="showStation(4)" class="bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-300 px-4 py-2 rounded-xl text-sm font-bold transition cursor-pointer">
+          ← Volver
+        </button>
+        <button onclick="showStation(6)" class="bg-slate-800 hover:bg-slate-900 text-white px-4 py-2 rounded-xl text-sm font-bold transition cursor-pointer">
+          Ir al Cierre →
+        </button>
+      </div>
+    </section>
+
+    <!-- ESTACIÓN 6: CIERRE -->
+    <section id="station-6" class="station-panel hidden bg-white border border-slate-300 rounded-2xl p-5 sm:p-7 shadow-md">
+      <div class="flex flex-wrap justify-between items-start gap-3 pb-3 mb-4 border-b border-slate-200">
+        <div>
+          <h2 class="text-lg sm:text-xl font-bold text-slate-900">6. Cierre: tu conclusión del laboratorio</h2>
+          <p class="text-xs sm:text-sm text-slate-600">Sintetiza tu aprendizaje y descarga tu bitácora en PDF.</p>
+        </div>
+        <span class="bg-violet-100 text-violet-900 border border-violet-300 px-2.5 py-1 rounded-full text-xs font-bold">10 min</span>
+      </div>
+
+      <div class="space-y-3">
+        <div>
+          <label for="closingPrompt" class="block text-xs font-bold text-slate-800 mb-1">1. Elige una idea detonadora:</label>
+          <select id="closingPrompt" class="w-full p-2.5 rounded-xl border border-slate-300 bg-white text-xs text-slate-900 focus:outline-none">
+            <option value="Antes pensaba que la tecnología en traducción...">Antes pensaba que la tecnología en traducción...</option>
+            <option value="Ahora entiendo que...">Ahora entiendo que...</option>
+            <option value="Una habilidad que necesito desarrollar es...">Una habilidad que necesito desarrollar es...</option>
+            <option value="Una tarea que nunca delegaría sin verificar es...">Una tarea que nunca delegaría sin verificar es...</option>
+            <option value="Mi próximo paso profesional será...">Mi próximo paso profesional será...</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="closingCompletion" class="block text-xs font-bold text-slate-800 mb-1">2. Completa tu idea:</label>
+          <textarea id="closingCompletion" rows="2" placeholder="Escribe tu complemento..." class="w-full p-2.5 rounded-xl border border-slate-300 bg-white text-xs text-slate-900 focus:outline-none"></textarea>
+        </div>
+
+        <div>
+          <label for="question2030" class="block text-xs font-bold text-slate-800 mb-1">3. ¿Qué tendrá que saber un traductor en 2030 que hoy no se enseña?</label>
+          <textarea id="question2030" rows="2" placeholder="Tu visión a futuro..." class="w-full p-2.5 rounded-xl border border-slate-300 bg-white text-xs text-slate-900 focus:outline-none"></textarea>
+        </div>
+
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-4">
+          <label for="studentFinalConclusion" class="block text-xs font-bold text-slate-900 mb-1">
+            4. Mi conclusión personal
+          </label>
+          <textarea id="studentFinalConclusion" rows="3" placeholder="Resume con qué visión cierras esta materia..." class="w-full p-2.5 rounded-xl border border-slate-300 bg-white text-xs text-slate-900 focus:outline-none"></textarea>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap justify-between items-center gap-3 mt-5 pt-4 border-t border-slate-200 no-print">
+        <button onclick="showStation(5)" class="bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-300 px-4 py-2 rounded-xl text-sm font-bold transition cursor-pointer">
+          ← Volver
+        </button>
+        <button onclick="window.print()" class="bg-slate-800 hover:bg-slate-900 text-white px-4 py-2 rounded-xl text-sm font-bold transition cursor-pointer shadow-sm">
+          🖨️ Descargar bitácora en PDF
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    const statements = [
+      "1. La traducción automática ya puede resolver cualquier texto especializado.",
+      "2. Saber utilizar IA será tan importante como saber utilizar una herramienta de traducción asistida (CAT).",
+      "3. El trabajo del traductor pasa de traducir desde cero a revisar y gestionar resultados.",
+      "4. En unos años, los clientes dejarán de pagar por palabra.",
+      "5. Un traductor que no se especializa tendrá más dificultades para competir."
+    ];
+
+    const votes = {};
+
+    function renderStatements() {
+      const container = document.getElementById('statementsContainer');
+      container.innerHTML = statements.map((text, idx) => `
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-3.5">
+          <div class="font-bold text-slate-900 text-xs sm:text-sm mb-2">${text}</div>
+          <div class="flex flex-wrap gap-1.5 mb-2 no-print">
+            <button id="btn-${idx}-agree" onclick="setVote(${idx}, 'agree', 'Estoy de acuerdo')" class="vote-btn px-2.5 py-1.5 rounded-lg border border-slate-300 bg-white text-slate-700 text-xs font-medium transition cursor-pointer hover:bg-slate-100">
+              ✅ De acuerdo
+            </button>
+            <button id="btn-${idx}-unsure" onclick="setVote(${idx}, 'unsure', 'No estoy seguro')" class="vote-btn px-2.5 py-1.5 rounded-lg border border-slate-300 bg-white text-slate-700 text-xs font-medium transition cursor-pointer hover:bg-slate-100">
+              🤔 No estoy seguro
+            </button>
+            <button id="btn-${idx}-disagree" onclick="setVote(${idx}, 'disagree', 'No estoy de acuerdo')" class="vote-btn px-2.5 py-1.5 rounded-lg border border-slate-300 bg-white text-slate-700 text-xs font-medium transition cursor-pointer hover:bg-slate-100">
+              ❌ En desacuerdo
+            </button>
+          </div>
+          <div class="text-[11px] font-bold text-slate-600 mb-1.5" id="vote-label-${idx}">
+            Postura: Pendiente
+          </div>
+          <input type="text" placeholder="Argumento breve..." class="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 bg-white text-xs text-slate-900 focus:outline-none" />
+        </div>
+      `).join('');
+    }
+
+    function setVote(idx, type, label) {
+      votes[idx] = label;
+      const styles = {
+        agree: 'bg-emerald-100 border-emerald-400 text-emerald-950',
+        unsure: 'bg-amber-100 border-amber-400 text-amber-950',
+        disagree: 'bg-rose-100 border-rose-400 text-rose-950'
+      };
+
+      ['agree', 'unsure', 'disagree'].forEach(opt => {
+        const btn = document.getElementById(`btn-${idx}-${opt}`);
+        btn.className = 'vote-btn px-2.5 py-1.5 rounded-lg border border-slate-300 bg-white text-slate-700 text-xs font-medium transition cursor-pointer hover:bg-slate-100';
+      });
+
+      const selectedBtn = document.getElementById(`btn-${idx}-${type}`);
+      selectedBtn.className = `vote-btn px-2.5 py-1.5 rounded-lg border text-xs font-bold transition cursor-pointer ${styles[type]}`;
+
+      document.getElementById(`vote-label-${idx}`).textContent = `Postura: ${label}`;
+      document.getElementById('voteProgress').textContent = `${Object.keys(votes).length} de ${statements.length} afirmaciones respondidas`;
+    }
+
+    const casesData = [
+      { title: "Contrato internacional", short: "Cláusula crítica", challenge: "Detectar una cláusula cuya traducción altere las obligaciones legales.", img: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=700&q=80" },
+      { title: "Ensayo clínico", short: "Medicina", challenge: "Verificar terminología médica y consistencia estricta en el protocolo clínico.", img: "https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=700&q=80" },
+      { title: "Campaña publicitaria", short: "Transcreación", challenge: "Adaptar un eslogan internacional para México sin perder impacto.", img: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=700&q=80" },
+      { title: "Video corporativo", short: "Audiovisual", challenge: "Traducir, subtitular y adaptar contenido audiovisual.", img: "https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=700&q=80" },
+      { title: "Manual técnico", short: "Seguridad", challenge: "Instrucciones operativas sin errores de seguridad física.", img: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=700&q=80" },
+      { title: "Glosario financiero", short: "Falsos amigos", challenge: "Validar equivalentes financieros y evitar falsos amigos EN-ES.", img: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=80" }
+    ];
+
+    const caseAnswers = {};
+    let currentCaseIdx = 0;
+
+    function renderCases() {
+      const selector = document.getElementById('caseSelector');
+      selector.innerHTML = casesData.map((c, idx) => `
+        <button id="case-tab-${idx}" onclick="selectCase(${idx})" class="case-tab text-left p-2 rounded-xl border transition cursor-pointer ${idx === 0 ? 'bg-sky-100 border-sky-400 text-sky-950' : 'bg-slate-50 border-slate-200 text-slate-800 hover:bg-slate-100'}">
+          <strong class="block text-xs">${idx + 1}. ${c.title}</strong>
+          <span class="text-[10px] text-slate-500">${c.short}</span>
+        </button>
+      `).join('');
+      loadCaseData(0);
+    }
+
+    function saveCurrentCase() {
+      caseAnswers[currentCaseIdx] = {
+        q1: document.getElementById('q1_ai').value,
+        q2: document.getElementById('q2_human').value,
+        q3: document.getElementById('q3_risks').value,
+        q4: document.getElementById('q4_tools').value,
+        q5: document.getElementById('q5_value').value
+      };
+    }
+
+    function selectCase(idx) {
+      saveCurrentCase();
+      currentCaseIdx = idx;
+      casesData.forEach((_, i) => {
+        const el = document.getElementById(`case-tab-${i}`);
+        el.className = i === idx
+          ? 'case-tab text-left p-2 rounded-xl border transition cursor-pointer bg-sky-100 border-sky-400 text-sky-950'
+          : 'case-tab text-left p-2 rounded-xl border transition cursor-pointer bg-slate-50 border-slate-200 text-slate-800 hover:bg-slate-100';
+      });
+      loadCaseData(idx);
+    }
+
+    function loadCaseData(idx) {
+      const item = casesData[idx];
+      document.getElementById('caseTag').textContent = `Encargo #${idx + 1}`;
+      document.getElementById('caseTitle').textContent = item.title;
+      document.getElementById('caseChallenge').textContent = `Desafío: ${item.challenge}`;
+      const imgEl = document.getElementById('caseImage');
+      imgEl.src = item.img;
+      imgEl.onerror = () => {
+        imgEl.src = `https://placehold.co/600x400/dbeafe/1e40af?text=${encodeURIComponent(item.title)}`;
+      };
+
+      const saved = caseAnswers[idx] || { q1: '', q2: '', q3: '', q4: '', q5: '' };
+      document.getElementById('q1_ai').value = saved.q1;
+      document.getElementById('q2_human').value = saved.q2;
+      document.getElementById('q3_risks').value = saved.q3;
+      document.getElementById('q4_tools').value = saved.q4;
+      document.getElementById('q5_value').value = saved.q5;
+    }
+
+    const skillsList = [
+      "Dominio de herramientas de IA",
+      "Especialización temática",
+      "Investigación documental y terminológica",
+      "Pensamiento crítico",
+      "Redacción y competencia lingüística",
+      "Gestión de proyectos",
+      "Comunicación con clientes",
+      "Control de calidad y evaluación de IA",
+      "Adaptación cultural y transcreación",
+      "Automatización de procesos de trabajo"
+    ];
+
+    function renderSkills() {
+      const grid = document.getElementById('skillsGrid');
+      grid.innerHTML = skillsList.map((skill, idx) => `
+        <div id="skill-card-${idx}" class="bg-slate-50 border border-slate-200 rounded-xl p-2.5 flex justify-between items-center gap-2">
+          <span class="font-semibold text-xs text-slate-800">${skill}</span>
+          <input type="number" min="0" max="100" step="5" value="0" id="skill-input-${idx}" onchange="updateBudget(${idx})" oninput="updateBudget(${idx})" class="w-16 p-1 rounded-lg border border-slate-300 font-bold text-center text-xs text-slate-900 focus:outline-none" />
+        </div>
+      `).join('');
+    }
+
+    function showAuctionMessage(msg) {
+      const alertBox = document.getElementById('auctionAlert');
+      if (!msg) {
+        alertBox.classList.add('hidden');
+        alertBox.textContent = '';
+        return;
+      }
+      alertBox.textContent = msg;
+      alertBox.classList.remove('hidden');
+    }
+
+    function updateBudget(changedIdx) {
+      showAuctionMessage('');
+      const inputs = skillsList.map((_, idx) => document.getElementById(`skill-input-${idx}`));
+      let values = inputs.map(inp => Math.max(0, parseInt(inp.value, 10) || 0));
+
+      const activeCount = values.filter(v => v > 0).length;
+      if (activeCount > 5) {
+        showAuctionMessage("⚠️ Máximo 5 habilidades. Reduce una antes de asignar otra.");
+        inputs[changedIdx].value = 0;
+        values[changedIdx] = 0;
+      }
+
+      let total = values.reduce((acc, v) => acc + v, 0);
+      if (total > 100) {
+        const overflow = total - 100;
+        const adjusted = Math.max(0, values[changedIdx] - overflow);
+        inputs[changedIdx].value = adjusted;
+        values[changedIdx] = adjusted;
+        total = 100;
+        showAuctionMessage("⚠️ Presupuesto máximo: 100 puntos.");
+      }
+
+      const finalCount = values.filter(v => v > 0).length;
+      values.forEach((val, idx) => {
+        const card = document.getElementById(`skill-card-${idx}`);
+        if (val > 0) {
+          card.className = 'bg-emerald-50 border border-emerald-300 rounded-xl p-2.5 flex justify-between items-center gap-2';
+        } else {
+          card.className = 'bg-slate-50 border border-slate-200 rounded-xl p-2.5 flex justify-between items-center gap-2';
+        }
+      });
+
+      document.getElementById('pointsUsedText').textContent = `Puntos: ${total} / 100`;
+      document.getElementById('skillsCountText').textContent = `Habilidades: ${finalCount} / 5`;
+
+      const remaining = 100 - total;
+      const statusEl = document.getElementById('budgetStatus');
+      const fillEl = document.getElementById('budgetProgress');
+      fillEl.style.width = `${total}%`;
+
+      if (remaining === 0 && finalCount === 5) {
+        statusEl.textContent = "✅ Completo (5/5)";
+        statusEl.className = "text-emerald-700";
+        fillEl.className = "h-full bg-emerald-500 transition-all duration-200";
+      } else {
+        statusEl.textContent = `Disponible: ${remaining} pts`;
+        statusEl.className = "text-sky-700";
+        fillEl.className = "h-full bg-sky-600 transition-all duration-200";
+      }
+    }
+
+    function showStation(num) {
+      document.querySelectorAll('.station-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById(`station-${num}`).classList.remove('hidden');
+
+      for (let i = 1; i <= 6; i++) {
+        const btn = document.getElementById(`nav-${i}`);
+        const badge = btn.querySelector('span');
+        if (i === num) {
+          btn.className = 'nav-btn bg-slate-800 text-white border border-slate-800 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition flex items-center gap-1.5 cursor-pointer';
+          badge.className = 'bg-white/20 px-1.5 py-0.5 rounded text-[10px]';
+        } else {
+          btn.className = 'nav-btn bg-white text-slate-700 hover:bg-slate-100 border border-slate-300 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition flex items-center gap-1.5 cursor-pointer';
+          badge.className = 'bg-slate-100 text-slate-600 px-1.5 py-0.5 rounded text-[10px]';
+        }
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    const activeIntervals = {};
+
+    function formatTime(sec) {
+      const m = String(Math.floor(sec / 60)).padStart(2, '0');
+      const s = String(sec % 60).padStart(2, '0');
+      return `${m}:${s}`;
+    }
+
+    function startTimer(elementId, duration) {
+      clearInterval(activeIntervals[elementId]);
+      let remaining = duration;
+      const display = document.getElementById(elementId);
+      display.className = "font-mono text-lg font-bold text-slate-900";
+      display.textContent = formatTime(remaining);
+
+      activeIntervals[elementId] = setInterval(() => {
+        remaining--;
+        if (remaining <= 10) {
+          display.className = "font-mono text-lg font-bold text-rose-600";
+        }
+        if (remaining <= 0) {
+          clearInterval(activeIntervals[elementId]);
+          display.textContent = "00:00";
+        } else {
+          display.textContent = formatTime(remaining);
+        }
+      }, 1000);
+    }
+
+    function resetTimer(elementId, duration) {
+      clearInterval(activeIntervals[elementId]);
+      const display = document.getElementById(elementId);
+      display.className = "font-mono text-lg font-bold text-slate-900";
+      display.textContent = formatTime(duration);
+    }
+
+    renderStatements();
+    renderCases();
+    renderSkills();
+  </script>
+</body>
+</html>
